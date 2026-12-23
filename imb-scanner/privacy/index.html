@@ -48,7 +48,7 @@
 <p class="sub">
   Solvoj IMb Scanner for Android (<code>com.solvoj.imb.android.app</code>)
   and iPhone (<code>com.solvoj.imb.ios.app</code>)<br>
-  Published by the IMb Scanner development team · Last updated 8 December 2026</p>
+  Published by the IMb Scanner development team · Last updated 23 December 2026</p>
 
 <div class="summary">
   <p><strong>In short:</strong> The app itself does not collect, transmit, or
@@ -72,8 +72,9 @@
 
 <h2>What the app does</h2>
 <p>
-  Solvoj IMb Scanner uses your device camera to read USPS Intelligent Mail
-  Barcodes (IMb) printed on mail. Camera frames are analysed on your device to
+  Solvoj IMb Scanner uses your device camera to read USPS
+  barcodes printed on mail and on mail labels: the Intelligent Mail Barcode (IMb)
+  and those on package, tray and container labels. Camera frames are analysed on your device to
   decode the barcode, and the decoded result is shown to you.
 </p>
 
@@ -93,8 +94,8 @@
 <h2>Camera</h2>
 <p>
   The app needs camera access to read barcodes. Camera frames are processed in
-  memory on your device, in real time, to detect and decode an Intelligent Mail
-  Barcode. When a barcode is read and history is on, the app also keeps a small,
+  memory on your device, in real time, to detect and decode a USPS
+  barcode. When a barcode is read and history is on, the app also keeps a small,
   low-resolution picture of the mailpiece around the barcode, so you can
   recognise the reading later (see below). Frames are not uploaded, and the app
   does not save photographs to your photo library.
@@ -102,7 +103,8 @@
 
 <h2>Data stored on your device</h2>
 <p>
-  The app keeps a history of your readings: each decoded barcode, the date and
+  The app keeps a history of your readings: each decoded barcode,
+  including the tracking number on a package label, the date and
   time it was read, and a small picture of the mailpiece around the barcode.
   Because the picture may show part of an address, you are in control of it: you
   can delete a reading, clear the whole history, or pause history so new readings
@@ -125,6 +127,14 @@
   not by the app, and is governed by Google's privacy policy. On iPhone, the
   same goes for iCloud Backup and computer backups, made by iOS under Apple's
   privacy policy: they may include these, never the history.
+</p>
+
+<h2 id="tracking">USPS Tracking</h2>
+<p>
+  When you tap <strong>Track on USPS.com</strong>, the app opens USPS's website in
+  your browser, with the tracking number in the address, so USPS receives it. This
+  happens only when you tap. USPS's own privacy policy applies there. The app
+  itself still makes no connection to USPS.
 </p>
 
 <h2 id="pro">In-app purchases</h2>
@@ -158,7 +168,7 @@
 
 <h2>Permissions</h2>
 <p><strong>On iPhone</strong>, the app asks for one permission: the camera, to
-  view and decode Intelligent Mail Barcodes. It needs no other.</p>
+  view and decode USPS barcodes. It needs no other.</p>
 <p><strong>On Android:</strong></p>
 <table>
   <thead>
@@ -167,7 +177,7 @@
   <tbody>
     <tr>
       <td><code>android.permission.CAMERA</code></td>
-      <td>To view and decode Intelligent Mail Barcodes. This is the only permission the app asks you for.</td>
+      <td>To view and decode USPS barcodes. This is the only permission the app asks you for.</td>
     </tr>
     <tr>
       <td><code>android.permission.FLASHLIGHT</code></td>
